@@ -24,7 +24,7 @@ AJR Notes on getting the RoundTrip installed and running
    port select --set gcc mp-gcc49
    scons
    sudo scons install
-4. boost - boost installed by macports was compiled with clang, but am using gcc-49 with tmv and galsim - so do this: sudo port upgrade boost configure.compiler=macports-gcc-4.9
+4. boost - boost installed by macports was compiled with clang, but am using gcc-49 with tmv and galsim - so do this: sudo port upgrade boost configure.compiler=mp-gcc-4.9
 
 
 
